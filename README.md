@@ -209,7 +209,7 @@ The deployment environment uses Docker and Docker Compose to run the application
 Application access:
 
 ```text
-http://192.168.81.130:8081
+192.168.81.130:8081
 ```
 
 The address above is specific to the local lab environment and may differ in another deployment.
